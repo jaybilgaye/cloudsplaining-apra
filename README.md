@@ -56,5 +56,5 @@ play, not a code contribution (its risk categories are fixed).
 
 ## Related
 
-- Feeds the planned **IAM Policy Evaluation** blog post.
+- 📖 Blog: [IAM Policy Evaluation Logic — the diagram AWS should have made](https://aiopsone.com/blog/iam-policy-evaluation-logic) — how the access these findings flag is actually evaluated.
 - 🌐 More at **[aiopsone.com](https://aiopsone.com)**.
